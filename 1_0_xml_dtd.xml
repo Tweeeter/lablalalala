@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Internal DTD specification -->
+<!DOCTYPE student_records [
+    <!ELEMENT student_records (student+)>
+    <!ELEMENT student (name, rollno, marks, grade)>
+    
+    <!-- Element Type Definitions -->
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT rollno (#PCDATA)>
+    <!ELEMENT marks (#PCDATA)>
+    <!ELEMENT grade (#PCDATA)>
+    
+    <!-- Attribute Definitions -->
+    <!ATTLIST student id ID #REQUIRED>
+    <!ATTLIST student category (regular|distance) "regular">
+]>
+
+<!-- Valid XML following the above specified DTD rules -->
+<student_records>
+    
+    <!-- First Student -->
+    <student id="S001" category="regular">
+        <name>Aditya Bhushan Asthana</name>
+        <rollno>101</rollno>
+        <marks>92</marks>
+        <grade>A+</grade>
+    </student>
+
+    <!-- Second Student -->
+    <student id="S002" category="distance">
+        <name>John Doe</name>
+        <rollno>102</rollno>
+        <marks>85</marks>
+        <grade>A</grade>
+    </student>
+
+</student_records>
